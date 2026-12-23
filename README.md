@@ -2,7 +2,7 @@
 
 Клиент туннеля на базе Xray-core с интерфейсом Material You, личным кабинетом и оплатой подписки из приложения.
 
-**[Скачать 1.0.3 для ARM64](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.3/rzn-vpn-arm64-v8a.apk)** · [Страница выпуска](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/tag/v1.0.3) · [Контрольные суммы](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.3/SHA256SUMS)
+**[Скачать 1.0.8 для ARM64](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.8/rzn-vpn-arm64-v8a.apk)** · [Страница выпуска](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/tag/v1.0.8) · [Контрольные суммы](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.8/SHA256SUMS)
 
 Нужен **Android 9 или новее** и процессор **ARM64**. Версии для 32-битных устройств и x86 пока не выпускаются.
 
@@ -27,9 +27,9 @@
 
 ## Возможности
 
-- VLESS, VMess, Trojan, Shadowsocks и Hysteria2; Xray-core 26.11.9.
+- VLESS, VMess, Trojan, Shadowsocks и Hysteria2; Xray-core 26.12.22.
 - Material You, адаптивные цвета, светлая и тёмная темы, тематическая иконка и predictive back.
-- Отдельные списки «Серверы» и «Обходы», замер задержки и отображение трафика обходов.
+- Отдельные списки «Серверы» и «Обходы», избранное, сортировка по пингу, замер задержки и отображение трафика обходов.
 - «Россия напрямую» по умолчанию или «Только заблокированное»; локальные адреса всегда идут напрямую. Геоданные RunetFreedom и Re:filter.
 - «Исключения приложений»: выбранные приложения работают без туннеля. Популярные российские сервисы выбраны заранее; список можно изменить.
 - DNS: «Умный выбор» с Яндекс DoH для российских сайтов, Cloudflare или Google.
@@ -45,4 +45,4 @@
 
 Данные подписки и сеанс кабинета хранятся на телефоне в зашифрованном виде. Облачное резервное копирование отключено. Исключения приложений обрабатываются локально; список установленных приложений на сервер не передаётся.
 
-[Компоненты и лицензии](THIRD_PARTY_NOTICES.md) · [Сборка геофайлов и их источники](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.3/routing-data-source.zip).
+[Компоненты и лицензии](THIRD_PARTY_NOTICES.md) · [Сборка геофайлов и их источники](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.0.8/routing-data-source.zip).
