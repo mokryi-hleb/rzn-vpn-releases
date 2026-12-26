@@ -6,6 +6,7 @@ The application uses a local Android build of libXray with an updated Xray-core 
 - **Xray-core 26.12.22**, pinned by the Android build to `cb0b20ee851d` — [source](https://github.com/XTLS/Xray-core/tree/cb0b20ee851d), [Mozilla Public License 2.0](https://github.com/XTLS/Xray-core/blob/cb0b20ee851d/LICENSE).
 - **Go runtime and gomobile** — [Go license](https://go.dev/LICENSE), [gomobile source and license](https://go.googlesource.com/mobile/).
 - **AndroidX / Jetpack Compose**, including **graphics-shapes 1.0.1**, **Navigation Compose 2.9.8** and **WorkManager 2.11.2** — [source and licenses](https://android.googlesource.com/platform/frameworks/support/), Apache License 2.0.
+- **Material Symbols Rounded** by Google, 24 px, converted from SVG to Android VectorDrawable. [Source](https://github.com/google/material-design-icons/tree/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/symbols/web), [Apache License 2.0](https://github.com/google/material-design-icons/blob/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/LICENSE). The license is bundled in app/src/main/assets/licenses/material-symbols-Apache-2.0.txt.
 - **Kotlin and kotlinx.coroutines** — [Kotlin](https://github.com/JetBrains/kotlin), [coroutines](https://github.com/Kotlin/kotlinx.coroutines), Apache License 2.0.
 - **OkHttp 4.12.0 and Okio** — [source and license](https://github.com/square/okhttp/tree/parent-4.12.0), Apache License 2.0.
 
