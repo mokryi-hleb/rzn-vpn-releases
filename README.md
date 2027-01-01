@@ -2,7 +2,7 @@
 
 Клиент туннеля на базе Xray-core. В приложении можно управлять подписками, устройствами и оплатой.
 
-**[Скачать 1.1.5 для ARM64](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.5/rzn-vpn-arm64-v8a.apk)** · [Страница выпуска](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/tag/v1.1.5) · [Контрольные суммы](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.5/SHA256SUMS)
+**[Скачать 1.1.6 для ARM64](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.6/rzn-vpn-arm64-v8a.apk)** · [Страница выпуска](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/tag/v1.1.6) · [Контрольные суммы](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.6/SHA256SUMS)
 
 Нужен **Android 9 или новее** и процессор **ARM64**. Версии для 32-битных устройств и x86 пока не выпускаются.
 
@@ -51,4 +51,4 @@
 
 Данные подписки и сеанс кабинета хранятся на телефоне в зашифрованном виде. Облачное резервное копирование отключено. Исключения приложений обрабатываются локально; список установленных приложений на сервер не передаётся.
 
-[Компоненты и лицензии](THIRD_PARTY_NOTICES.md) · [Сборка геофайлов и их источники](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.5/routing-data-source.zip).
+[Компоненты и лицензии](THIRD_PARTY_NOTICES.md) · [Сборка геофайлов и их источники](https://github.com/mokryi-hleb/rzn-vpn-releases/releases/download/v1.1.6/routing-data-source.zip).
